@@ -1,0 +1,33 @@
+# Executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Static Libraries
+*.a
+*.lib
+
+# Dynamic Libraries
+*.dll
+*.so
+*.dylib
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
